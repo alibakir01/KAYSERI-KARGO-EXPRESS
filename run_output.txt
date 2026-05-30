@@ -1,0 +1,107 @@
+============================================================
+            KAYSERI KARGO EXPRESS
+     Urban Logistics & Distribution System (Kayseri)
+============================================================
+
+City map loaded: 19 roads from mapData.txt
+
+Loaded 14 packages for today's operation.
+
+=== MASTER REGISTRY (Daily Audit Log) ===
+  1. [PKG_KYS_001 -> Talas]
+  2. [PKG_KYS_002 -> Belsin]
+  3. [PKG_KYS_003 -> Ildem]
+  4. [PKG_KYS_004 -> Anbar]
+  5. [PKG_KYS_005 -> Erkilet]
+  6. [PKG_KYS_006 -> Mimsin]
+  7. [PKG_KYS_007 -> Alpaslan]
+  8. [PKG_KYS_008 -> Talas]
+  9. [PKG_KYS_009 -> Belsin]
+  10. [PKG_KYS_010 -> Kocasinan]
+  11. [PKG_KYS_011 -> Melikgazi]
+  12. [PKG_KYS_012 -> Hunat]
+  13. [PKG_KYS_013 -> Gesi]
+  14. [PKG_KYS_014 -> Mimsin]
+Total records logged: 14
+
+=== INTAKE BUFFER (Doubly Linked List) ===
+  [PKG_KYS_001 -> Talas] <->   [PKG_KYS_002 -> Belsin] <->   [PKG_KYS_003 -> Ildem] <->   [PKG_KYS_004 -> Anbar] <->   [PKG_KYS_005 -> Erkilet] <->   [PKG_KYS_006 -> Mimsin] <->   [PKG_KYS_007 -> Alpaslan] <->   [PKG_KYS_008 -> Talas] <->   [PKG_KYS_009 -> Belsin] <->   [PKG_KYS_010 -> Kocasinan] <->   [PKG_KYS_011 -> Melikgazi] <->   [PKG_KYS_012 -> Hunat] <->   [PKG_KYS_013 -> Gesi] <->   [PKG_KYS_014 -> Mimsin]
+Buffer size: 14
+
+-> Removing PKG_KYS_004 from the intake buffer (damaged label).
+=== INTAKE BUFFER (Doubly Linked List) ===
+  [PKG_KYS_001 -> Talas] <->   [PKG_KYS_002 -> Belsin] <->   [PKG_KYS_003 -> Ildem] <->   [PKG_KYS_005 -> Erkilet] <->   [PKG_KYS_006 -> Mimsin] <->   [PKG_KYS_007 -> Alpaslan] <->   [PKG_KYS_008 -> Talas] <->   [PKG_KYS_009 -> Belsin] <->   [PKG_KYS_010 -> Kocasinan] <->   [PKG_KYS_011 -> Melikgazi] <->   [PKG_KYS_012 -> Hunat] <->   [PKG_KYS_013 -> Gesi] <->   [PKG_KYS_014 -> Mimsin]
+Buffer size: 13
+
+=== DISPATCH PREPARATION ===
+
+[Sorting station] Moving buffer -> Standard Delivery Queue (FIFO):
+  enqueued [PKG_KYS_001 -> Talas]
+  enqueued [PKG_KYS_002 -> Belsin]
+  enqueued [PKG_KYS_003 -> Ildem]
+  enqueued [PKG_KYS_005 -> Erkilet]
+  enqueued [PKG_KYS_006 -> Mimsin]
+  enqueued [PKG_KYS_007 -> Alpaslan]
+  enqueued [PKG_KYS_008 -> Talas]
+  enqueued [PKG_KYS_009 -> Belsin]
+  enqueued [PKG_KYS_010 -> Kocasinan]
+  enqueued [PKG_KYS_011 -> Melikgazi]
+  enqueued [PKG_KYS_012 -> Hunat]
+  enqueued [PKG_KYS_013 -> Gesi]
+  enqueued [PKG_KYS_014 -> Mimsin]
+
+[Loading dock] Dequeue from line and PUSH onto the van (LIFO):
+  loaded into van: [PKG_KYS_001 -> Talas]
+  loaded into van: [PKG_KYS_002 -> Belsin]
+  loaded into van: [PKG_KYS_003 -> Ildem]
+  loaded into van: [PKG_KYS_005 -> Erkilet]
+
+[On route] Driver POPs packages (last loaded comes out first):
+  delivering [PKG_KYS_005 -> Erkilet]
+  delivering [PKG_KYS_003 -> Ildem]
+  delivering [PKG_KYS_002 -> Belsin]
+  delivering [PKG_KYS_001 -> Talas]
+
+Packages still waiting in the standard queue: 9
+
+=== ADDRESS DIRECTORY (AVL, sorted) ===
+  Alpaslan -> customer CUST_007
+  Anbar -> customer CUST_004
+  Belsin -> customer CUST_009
+  Erkilet -> customer CUST_005
+  Gesi -> customer CUST_013
+  Hunat -> customer CUST_012
+  Ildem -> customer CUST_003
+  Kocasinan -> customer CUST_010
+  Melikgazi -> customer CUST_011
+  Mimsin -> customer CUST_014
+  Talas -> customer CUST_008
+
+-> Lookup 'Talas': customer CUST_008
+-> Lookup 'Erkilet': customer CUST_005
+
+=== SHORTEST PATH (Dijkstra): Meydan -> Mimsin ===
+  Route : Meydan -> Talas -> Mimsin
+  Total : 19 km
+
+=== SHORTEST PATH (Dijkstra): Meydan -> Anbar ===
+  Route : Meydan -> Kocasinan -> Anbar
+  Total : 14 km
+
+=== MINIMUM SPANNING TREE (Kruskal's) ===
+  Belsin -- 3 --> Anbar
+  Hunat -- 3 --> Talas
+  Meydan -- 4 --> Alpaslan
+  Melikgazi -- 4 --> Hunat
+  Alpaslan -- 5 --> Talas
+  Kocasinan -- 5 --> Melikgazi
+  Ildem -- 6 --> Mimsin
+  Kocasinan -- 8 --> Anbar
+  Alpaslan -- 9 --> Erkilet
+  Gesi -- 9 --> Mimsin
+  Talas -- 11 --> Mimsin
+  Total network length: 67 km
+
+============================================================
+  KAYSERI KARGO EXPRESS - all systems operational. Drive safe!
+============================================================

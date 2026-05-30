@@ -1,0 +1,18 @@
+# PackageID Destination
+# e.g. PKG_KYS_001 will be delivered to Talas from the warehouse hub Meydan.
+# --- Original packages ---
+PKG_KYS_001 Talas
+PKG_KYS_002 Belsin
+PKG_KYS_003 Ildem
+PKG_KYS_004 Anbar
+PKG_KYS_005 Erkilet
+PKG_KYS_006 Mimsin
+PKG_KYS_007 Alpaslan
+PKG_KYS_008 Talas
+PKG_KYS_009 Belsin
+# --- Extra packages ---
+PKG_KYS_010 Kocasinan
+PKG_KYS_011 Melikgazi
+PKG_KYS_012 Hunat
+PKG_KYS_013 Gesi
+PKG_KYS_014 Mimsin
