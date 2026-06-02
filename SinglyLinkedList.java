@@ -63,6 +63,22 @@ public class SinglyLinkedList {
         System.out.println("Total records logged: " + size);
     }
 
+    /**
+     * findPackage - Searches the log for a package by ID.
+     * Returns the Package if found, null otherwise.
+     * Time complexity: O(n).
+     */
+    public Package findPackage(String packageID) {
+        Node current = head;
+        while (current != null) {
+            if (current.data.getPackageID().equals(packageID)) {
+                return current.data;
+            }
+            current = current.next;
+        }
+        return null;
+    }
+
     public int size() {
         return size;
     }

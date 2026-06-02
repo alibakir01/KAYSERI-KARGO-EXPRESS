@@ -16,3 +16,5 @@ PKG_KYS_011 Melikgazi
 PKG_KYS_012 Hunat
 PKG_KYS_013 Gesi
 PKG_KYS_014 Mimsin
+PKG_KYS_099 Gesi
+PKG_KYS_015 Belsin
